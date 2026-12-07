@@ -1,5 +1,6 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111827,100:0f172a&height=210&section=header&text=Yekta%20%7C%20bnYekta&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=🛸%20Space%20Shuttles%20%26%20Rockets%20%E2%80%A2%20🤖%20YAFL%20Mechatronics%20%235773%20%E2%80%A2%20⚡%20Wizzy&descAlignY=62&descSize=15" width="100%" />
+  <h1>🚀 Yekta | bnYekta</h1>
+  <p><b>Space Shuttles & Rockets • YAFL Mechatronics (#5773) • Wizzy</b></p>
 </div>
 
 <p align="center">
@@ -37,7 +38,18 @@
 
 ---
 
-### 💻 Software Stack (Yazılım)
+### 📐 CAD & 3D Engineering
+<p>
+  <img src="https://img.shields.io/badge/SOLIDWORKS-3DEXPERIENCE-E32219?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+  <img src="https://img.shields.io/badge/CATIA-3D_CAD-005386?style=for-the-badge&logo=dassaultsystemes&logoColor=white" />
+  <img src="https://img.shields.io/badge/Onshape-Cloud_CAD-1B5FAA?style=for-the-badge&logo=onshape&logoColor=white" />
+  <img src="https://img.shields.io/badge/Autodesk_Fusion-CAD_%2F_CAM-FF6A00?style=for-the-badge&logo=autodesk&logoColor=white" />
+  <img src="https://img.shields.io/badge/Blender_3D-Modeling-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
+</p>
+
+---
+
+### 💻 Software Stack
 <p>
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
@@ -47,12 +59,12 @@
   <img src="https://img.shields.io/badge/GitHub_Pro-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-### ⚙️ Robotics, Embedded & CAD (Robotik & Donanım)
+---
+
+### ⚙️ Robotics & Embedded Hardware
 <p>
   <img src="https://img.shields.io/badge/FRC_Robotics-5773-0066B3?style=for-the-badge&logo=first&logoColor=white" />
   <img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" />
   <img src="https://img.shields.io/badge/Raspberry_Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" />
-  <img src="https://img.shields.io/badge/CAD_%26_3D_Design-0696D7?style=for-the-badge&logo=autodesk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Blender_3D-F5792A?style=for-the-badge&logo=blender&logoColor=white" />
 </p>
