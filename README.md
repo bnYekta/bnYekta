@@ -30,6 +30,15 @@
 
 ---
 
+### 🏅 Certifications & Badges
+<p align="left">
+  <a href="https://www.credly.com/users/yekta-karakaya">
+    <img src="https://img.shields.io/badge/NASA-Open_Science_101_Certified-0B3D91?style=for-the-badge&logo=nasa&logoColor=38BDF8" alt="NASA Open Science 101" />
+  </a>
+</p>
+
+---
+
 ### 🚀 Space Simulations, Rockets & Space Shuttles
 - **Space Shuttles & Orbital Vehicles:** Space Shuttle *Atlantis* (STS) cockpit checklists, OMS orbital insertion, payload bay deployment, deorbit burns & dead-stick runway landings
 - **Heavy Lift & Historic Rockets:** Saturn V (Apollo), Falcon 9, Starship & custom multi-stage launch vehicles
